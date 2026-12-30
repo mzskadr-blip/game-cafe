@@ -76,7 +76,8 @@ const GAMES=[
  {t:'外食チェーン麻雀',icon:'🀄',d:'麻雀・CPU戦<br>外食チェーンのロゴ牌で打つ麻雀。独自役と山岡家の下克上！',c:'#fecaca',cat:'vs',u:'https://mzskadr-blip.github.io/gaisyoku/'},
  {t:'にゃんこ煩悩大暴走',icon:'🐱',d:'対戦カード<br>煩悩108を超えるな！猫カードで理性🧠を守り抜け。',c:'#fda4af',cat:'vs',u:'https://mzskadr-blip.github.io/nyanko-bonno108/'},
  {t:'ヒトスジナワ',icon:'➰',d:'1〜8人・協力パズル<br>カードの線を一本につなごう！初期手札とパス設定も選べるよ。',c:'#99f6e4',cat:'coop',u:'https://mzskadr-blip.github.io/hitosuzinawa/'},
- {t:'チーズは誰が食べた？',icon:'🧀',d:'4〜8人・正体隠匿<br>夜中にチーズを盗んだ泥棒は誰？起きた時間の証言で推理しよう。',c:'#fef08a',cat:'vs logic',u:'https://mzskadr-blip.github.io/cheese-thief/'}
+ {t:'チーズは誰が食べた？',icon:'🧀',d:'4〜8人・正体隠匿<br>夜中にチーズを盗んだ泥棒は誰？起きた時間の証言で推理しよう。',c:'#fef08a',cat:'vs logic',u:'https://mzskadr-blip.github.io/cheese-thief/'},
+ {t:'アトリエ・オークション',icon:'🖼️',d:'3〜5人・競りオークション<br>有名画家の名画＆新人画伯の絵を売買して資産トップを目指せ！',c:'#e0e7ff',cat:'vs',u:'https://mzskadr-blip.github.io/atelier-auction/'}
 ];
 const grid=document.getElementById('grid');
 grid.innerHTML=GAMES.map((g,i)=>`<a class="card" style="--c:${g.c}" data-cat="${g.cat}" href="${g.u}">
